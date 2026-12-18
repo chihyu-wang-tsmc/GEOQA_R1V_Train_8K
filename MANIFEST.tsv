@@ -1,0 +1,5 @@
+# Hugging Face dataset leonardPKU/GEOQA_R1V_Train_8K, revision 9a9df3e7e9b444fb53f845cd0f3e75e201d939ce, listed 2026-12-18
+path	bytes	sha256	check	stored_as	url
+.gitattributes	2461	-	not-copied	-	https://huggingface.co/datasets/leonardPKU/GEOQA_R1V_Train_8K/resolve/9a9df3e7e9b444fb53f845cd0f3e75e201d939ce/.gitattributes
+README.md	502	f5eb698a257a187e7a7873075ed6e855518946a9c0692f9a34e357c15fcea887	size+hf-git-blob-sha1-verified	GEOQA_R1V_Train_8K	https://huggingface.co/datasets/leonardPKU/GEOQA_R1V_Train_8K/resolve/9a9df3e7e9b444fb53f845cd0f3e75e201d939ce/README.md
+data/train-00000-of-00001.parquet	58373944	6e85008c646b836bfca61cfe008d23c27cc8669a386dc35e8e167b25173f79b8	size+hf-lfs-sha256-verified	GEOQA_R1V_Train_8K	https://huggingface.co/datasets/leonardPKU/GEOQA_R1V_Train_8K/resolve/9a9df3e7e9b444fb53f845cd0f3e75e201d939ce/data/train-00000-of-00001.parquet
